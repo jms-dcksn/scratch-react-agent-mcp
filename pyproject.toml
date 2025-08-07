@@ -1,0 +1,12 @@
+[project]
+name = "scratch-react-mcp"
+version = "0.1.1"
+description = "API orchestration direct with OpenAI and custom MCP client session management"
+authors = [{ name = "James Dickson", email = "james.dickson@uipath.com" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.12.3",
+    "openai>=1.98.0",
+    "uipath>=2.1.12",
+]
